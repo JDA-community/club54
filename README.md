@@ -114,4 +114,5 @@ Nous croyons que l'Afrique doit être non seulement utilisatrice mais également
 
 Nous commençons par les bases, nous apprenons ensemble et nous progressons ensemble.
 
-**CLUB54 — Développer.**
+**CLUB54 — Développer club.**
+formateur Ir musaka chrispin
