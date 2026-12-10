@@ -115,4 +115,14 @@ Nous croyons que l'Afrique doit être non seulement utilisatrice mais également
 Nous commençons par les bases, nous apprenons ensemble et nous progressons ensemble.
 
 **CLUB54 — Développer club.**
+
+**Contenu de la semaine 1 :**
+- [Cours : Introduction au HTML](SEMAINE-1/cours-html.md)
+- [Exercice pratique : Créer une maquette de blog](SEMAINE-1/exercices.md)
 formateur Ir musaka chrispin
+
+suivez moi ici:
+
+fecebook: https://www.facebook.com/profile.php?id=61565202385374
+
+linkedln: https://www.linkedin.com/in/chrispin-musaka-b0419b379?utm_source=share_via&utm_content=profile&utm_medium=member_android
